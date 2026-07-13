@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - run: echo "Hello from the scheduler"
+      - run: echo "Hello from the scheduler. It works!"
